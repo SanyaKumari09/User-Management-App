@@ -54,6 +54,6 @@ app.post('/create',async (req,res)=>{
     res.redirect("/read");
 });
 
-app.listen(3000, function(req,res){
-    console.log("Server is running on PORT 3000");
+app.listen(3500, function(req,res){
+    console.log("Server is running on PORT 3500");
 });
